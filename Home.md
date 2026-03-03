@@ -8,7 +8,7 @@ Welcome to the official documentation for **AH**, a high-performance, modular Au
 * [🛠 Commands & Permissions](https://github.com/comonier/AH/wiki/Commands-and-Permissions)
 * [💰 Claim Blocks Trading](https://github.com/comonier/AH/wiki/Claim-Blocks)
 * [🔗 Discord Integration](https://github.com/comonier/AH/wiki/Discord-Webhook)
-* [📂 Configuration Files](https://github.com)
+* [📂 Configuration Files](https://github.com/comonier/AH/wiki/Configuration-Setup)
 
 ---
 > [!IMPORTANT]
