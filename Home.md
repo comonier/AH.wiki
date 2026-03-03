@@ -1,0 +1,15 @@
+Welcome to the AH wiki!
+# Welcome to the AH Auction House Wiki 🛒
+
+Welcome to the official documentation for **AH**, a high-performance, modular Auction House plugin for **Minecraft 1.21.1+**.
+
+### 📖 Navigation
+* [🚀 Installation & Requirements](https://github.com)
+* [🛠 Commands & Permissions](https://github.com)
+* [💰 Claim Blocks Trading](https://github.com)
+* [🔗 Discord Integration](https://github.com)
+* [📂 Configuration Files](https://github.com)
+
+---
+> [!IMPORTANT]
+> This is a **v1.0 Build**. Report any bugs to the developer.
